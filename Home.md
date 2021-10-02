@@ -1,0 +1,2 @@
+# Simple Discord Ticket Bot **(SDTB)** #
+A simple ticket bot for your Discord server's needs, written in Python using the Discord API wrapper. A lot of ticket bots for Discord exist all over the web, this one might not be the best one, but give it a try, it's quite simple, and if you ever need help, you can join the official [Discord server](https://discord.gg/DQMgmn6keK "GitHub/RRyan2447") for support from the community or the developers themselves.
