@@ -1,5 +1,3 @@
-# Setting Up The Bot #
-
 ### Making the bot ###
 You first need to make a new bot on the [Discord Developer Portal](https://discord.com/developers "Discord Developer Portal") by selecting `New Application`, giving it a name and selecting `Create`. Upon the creation of your application, you should go to the `Bot` section on the left and select `Add Bot`, thus creating a Discord bot. You should select the `Copy` button under the `Token` section and keep note of the bot token. You can then go to `OAuth2` section on the left, select `bot` as the scope and `administrator` as the bot permissions, open the link generated and add it to your Discord server.
 
