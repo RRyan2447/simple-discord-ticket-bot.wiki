@@ -1,5 +1,3 @@
-# Errors #
-
 ## Bot related errors ##
 `[00:00:00] One or multiple JSON files are missing, check the wiki for more info`:
 * You may not have `config.json` or `tickets.json`, if so run the `sdtb-setup.exe` and type <kbd>Y</kbd> → <kbd>j</kbd>
