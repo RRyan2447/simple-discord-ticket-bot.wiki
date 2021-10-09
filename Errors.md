@@ -40,3 +40,6 @@
 `[00:00:00] Your version is outdated '1.0' the newest version is '1.1'`:
 * Update the bot by downloading the latest sdtb-setup.exe from the [releases page](https://github.com/RRyan2447/simple-discord-ticket-bot/releases "Releases Page") and copying the old configuration into the new `config.json` file that will be generated
 * Please report this issue to the developers if it persists even after updating to the latest version
+
+`[00:00:00] Lib is missing, consider using 'sdtb-setup.exe' to download the required dependencies`:
+* Run `sdtb-setup.exe`, confirm your choice with <kbd>Y</kbd> and select to download lib with <kbd>l</kbd>
